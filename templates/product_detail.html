@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block title %}{{ product.name }} - Product Details{% endblock %}
+
+{% block head %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/product_detail.css') }}">
+{% endblock %}
+
+{% block content %}
+<div class="product-container">
+    <div class="product-image">
+        <img src="{{ url_for('static', filename=product.image.split('static/')[1]) }}" alt="{{ product.name }}">
+    </div>
+
+    <div class="product-info">
+        <h2>{{ product.name }}</h2>
+        <p class="description">{{ product.description }}</p>
+        
+        {% if product.best_seller %}
+            <span class="best-seller">Best Seller</span>
+        {% endif %}
+        
+        <p class="quality"><strong>Quality:</strong> {{ product.quality }}</p>
+
+        <div class="price-section">
+            {% if product.discount > 0 %}
+                <p class="original-price">₹{{ product.price }}</p>
+                <p class="discounted-price">₹{{ '%.2f' | format(product.price - (product.price * product.discount / 100)) }}</p>
+                <p class="discount">-{{ product.discount }}% Off</p>
+            {% else %}
+                <p class="final-price">₹{{ product.price }}</p>
+            {% endif %}
+        </div>
+
+        <p class="quantity"><strong>Stock:</strong> {{ product.quantity }} available</p>
+
+        
+
+        <div class="action-buttons">
+            <a href="{{ url_for('checkout', product_id=product.id) }}" class="btn buy-now">Buy Now</a>
+            
+        </div>
+    </div>
+</div>
+{% endblock %}

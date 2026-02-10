@@ -1,0 +1,207 @@
+
+
+
+.navbar .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar .nav-links li {
+    display: inline-block;
+    margin: 0 10px;
+    position: relative;
+    padding: 5px 0;
+}
+
+.navbar .nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    align-items: center;
+    font-weight: 500;
+    position: relative;
+    padding: 5px;
+    transition: all 0.4s ease;
+
+}
+
+.navbar .nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background-color: #ffeb3b;
+    transition: width 0.3s ease;
+}
+
+.navbar .nav-links a:hover {
+    color: #ffeb3b;
+    transform: translateY(-2px);
+}
+
+.navbar .nav-links a:hover::after {
+    width: 100%;
+}
+
+.navbar .auth-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navbar .auth-links .btn {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid white;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 6px; /* Rectangular shape */
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.navbar .auth-links .btn:hover {
+    background-color: #ffeb3b;
+    color: #0d47a1;
+    box-shadow: 0 4px 12px rgba(255, 235, 59, 0.3);
+}
+
+.navbar .auth-links .btn::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0%;
+    height: 2px;
+    background-color: #0d47a1;
+    transition: width 0.3s ease;
+}
+
+.navbar .auth-links .btn:hover::after {
+    width: 100%;
+}
+
+/* Footer Styles */
+.footer {
+    background: linear-gradient(90deg, #0d47a1 0%, #08306b 100%);
+    color: white;
+    padding: 50px 0 30px;
+    text-align: center;
+    width: 100%;
+    font-family: 'Segoe UI', sans-serif;
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Centering Content */
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    gap: 20px;
+}
+
+/* Footer Sections */
+.footer-section {
+    flex: 1;
+    min-width: 250px;
+    margin: 10px;
+    text-align: left;
+}
+
+/* Titles */
+.footer-section h2 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    color: #ffeb3b;
+    position: relative;
+    display: inline-block;
+}
+
+.footer-section h2::after {
+    content: '';
+    display: block;
+    width: 30px;
+    height: 3px;
+    background-color: #ffeb3b;
+    margin-top: 4px;
+    border-radius: 2px;
+}
+
+/* Links Styling */
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+.footer-section ul li {
+    margin: 8px 0;
+}
+
+.footer-section ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.footer-section ul li a::after {
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: -3px;
+    left: 0;
+    background-color: #ffeb3b;
+    transition: width 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+    color: #ffeb3b;
+}
+
+.footer-section ul li a:hover::after {
+    width: 100%;
+}
+
+/* Social Icons (Optional) */
+.footer .social-icons {
+    margin-top: 20px;
+}
+
+.footer .social-icons a {
+    display: inline-block;
+    margin: 0 10px;
+    color: white;
+    font-size: 20px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer .social-icons a:hover {
+    color: #ffeb3b;
+    transform: scale(1.2);
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    padding: 15px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    background-color: #0b3d91;
+    color: #ffeb3b;
+    margin-top: 40px;
+    text-align: center;
+}

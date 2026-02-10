@@ -1,0 +1,74 @@
+/* OTP Page Styling - Blue & Yellow Theme */
+.otp-container {
+    max-width: 350px;
+    margin: 60px auto;
+    padding: 30px;
+    background: #f9f9f9;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    text-align: center;
+    border: 2px solid #004e98;
+}
+
+.otp-container h2 {
+    margin-bottom: 15px;
+    color: #004e98;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Error Message */
+.error-msg {
+    color: #c0392b;
+    font-size: 14px;
+    background: #ffe5e5;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+/* Form Styling */
+.otp-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.otp-form label {
+    text-align: left;
+    font-weight: 600;
+    color: #333;
+}
+
+.otp-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.otp-form input:focus {
+    border-color: #f4c430;
+    box-shadow: 0 0 5px rgba(244, 196, 48, 0.5);
+    outline: none;
+}
+
+/* Button Styling */
+.btn {
+    background: #f4c430;
+    color: #004e98;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+    background: #eebf00;
+    transform: translateY(-2px);
+}

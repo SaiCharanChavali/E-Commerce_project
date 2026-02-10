@@ -1,0 +1,149 @@
+/* Product Container */
+.product-container {
+    display: flex;
+    gap: 20px;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.product-container:hover {
+    transform: translateY(-4px);
+}
+
+/* Product Image */
+.product-image img {
+    max-width: 400px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Product Info */
+.product-info {
+    flex: 1;
+}
+
+h2 {
+    font-size: 26px;
+    color: #0d47a1;
+    margin-bottom: 10px;
+}
+
+/* Quality */
+.quality {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Pricing */
+.price-section {
+    margin: 15px 0;
+}
+
+.original-price {
+    text-decoration: line-through;
+    color: #999;
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+.discounted-price {
+    color: #1565c0; /* blue shade */
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.discount {
+    color: #ff6f00; /* orange/gold */
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Quantity */
+.quantity {
+    font-size: 15px;
+    color: #555;
+    margin-top: 10px;
+}
+
+/* Action Buttons */
+.action-buttons {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: none;
+}
+
+/* Buy Now Button */
+.buy-now {
+    background-color: #0d47a1;
+    color: white;
+}
+
+.buy-now:hover {
+    background-color: #1565c0;
+    transform: scale(1.05);
+}
+
+/* Favorite Button */
+.favorite-btn {
+    background-color: #ffca28;
+    color: #212121;
+}
+
+.favorite-btn:hover {
+    background-color: #fdd835;
+    transform: scale(1.05);
+}
+
+/* Best Seller Badge */
+.best-seller {
+    display: inline-block;
+    background: #ff9800;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 14px;
+    animation: pulse 1.5s infinite;
+}
+
+/* Pulse animation */
+@keyframes pulse {
+    0% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.05); opacity: 0.9; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+/* Review List */
+.review-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.review-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid #e0e0e0;
+    transition: background 0.3s;
+}
+
+.review-list li:hover {
+    background-color: #f5f5f5;
+}

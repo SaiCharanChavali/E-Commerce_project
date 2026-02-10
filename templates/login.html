@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+
+{% block head %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<div class="login-page">
+    <div class="login-container">
+        <div class="login-image">
+            <img src="{{ url_for('static', filename='images/login-character.png') }}" alt="Login Character">
+        </div>
+        <form class="login-form" method="POST" action="{{ url_for('login') }}">
+            <fieldset>
+                <legend>Login</legend>
+                
+                {% if error %}
+                <div class="error-message">
+                    {{ error }}
+                </div>
+                {% endif %}
+
+                <div class="form-group">
+                    <label for="username">Email</label>
+                    <input type="text" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <div class="password-input">
+                        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                        <button type="button" class="toggle-password" onclick="togglePassword()">
+                            <img src="{{ url_for('static', filename='images/eye.png') }}" alt="Toggle password">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="form-options">
+                    <div class="remember-me">
+                        <input type="checkbox" id="remember" name="remember">
+                        <label for="remember">Remember me</label>
+                    </div>
+                    <a href="{{ url_for('forgotpassword') }}" class="forgot-link">Forgot Password?</a>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit" class="btn btn-primary">Login</button>
+                </div>
+
+                <div class="form-links">
+                    <p> <a href="{{ url_for('register') }}">Create an account</a></p>
+                </div>
+            </fieldset>
+        </form>
+    </div>
+</div>
+
+<script>
+    function togglePassword() {
+        const passwordInput = document.getElementById('password');
+        const toggleButton = document.querySelector('.toggle-password img');
+        
+        if (passwordInput.type === 'password') {
+            passwordInput.type = 'text';
+            toggleButton.src = "{{ url_for('static', filename='images/hide.png') }}";
+        } else {
+            passwordInput.type = 'password';
+            toggleButton.src = "{{ url_for('static', filename='images/eye.png') }}";
+        }
+    }
+</script>
+{% endblock %}

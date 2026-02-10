@@ -1,0 +1,48 @@
+/* Payment Container Styling */
+.payment-container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: box-shadow 0.3s ease;
+}
+
+.payment-container:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.payment-container h2 {
+    color: #1d4ed8; /* Deep blue */
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+
+.payment-container p {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Pay Button Styling with Hover Animation */
+.pay-btn {
+    padding: 10px 24px;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: #facc15; /* Yellow */
+    color: #1d4ed8; /* Deep blue */
+    border: 2px solid transparent;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s, border 0.3s, transform 0.3s, box-shadow 0.3s;
+}
+
+.pay-btn:hover {
+    background-color: #fde047; /* Lighter yellow */
+    border-color: #1d4ed8;
+    color: #1d4ed8;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}

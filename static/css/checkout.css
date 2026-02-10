@@ -1,0 +1,86 @@
+/* Checkout Container */
+.checkout-container {
+    max-width: 600px; 
+    margin: 30px auto;
+    padding: 50px;
+    background: white; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    text-align: center;
+    border: 2px solid #1d4ed8; 
+    transition: box-shadow 0.3s ease;
+}
+
+.checkout-container:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Headings */
+h2, h3 {
+    text-align: center;
+    color: #1d4ed8; 
+    margin-bottom: 15px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 24px;
+}
+
+/* Form Layout */
+.checkout-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+}
+
+/* Labels */
+.checkout-form label {
+    text-align: left;
+    font-weight: 600;
+    color: #1e293b; 
+}
+
+/* Inputs */
+.checkout-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.checkout-form input:focus {
+    border-color: #1d4ed8; 
+    outline: none;
+}
+
+/* Button Styles */
+.btn {
+    background-color: #facc15; 
+    color: #1d4ed8; 
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 10px rgba(0, 86, 179, 0.3); 
+}
+
+.btn:hover {
+    background-color: #fde047; 
+    color: #1d4ed8;
+    transform: scale(1.03);
+    box-shadow: 0 6px 14px rgba(0, 86, 179, 0.4); 
+}
+
+
+.error-msg {
+    color: #dc2626; /* Red */
+    font-size: 14px;
+    background: #ffe5e5;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}

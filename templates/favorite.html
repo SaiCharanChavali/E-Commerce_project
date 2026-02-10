@@ -1,0 +1,19 @@
+<!-- templates/favorites.html -->
+{% extends "base.html" %}
+
+{% block title %}Your Wishlist{% endblock %}
+
+{% block content %}
+    <h2>Your Wishlist</h2>
+    <div class="product-container">
+        {% for item in favorites %}
+        <div class="product-card">
+            <img src="{{ item.image_url }}" alt="{{ item.name }}">
+            <h3>{{ item.name }}</h3>
+            <p>Price: ₹{{ item.price }}</p>
+            <a href="{{ url_for('product_detail', product_id=item.id) }}" class="btn">View</a>
+            <a href="{{ url_for('remove_favorite', product_id=item.id) }}" class="btn danger">Remove</a>
+        </div>
+        {% endfor %}
+    </div>
+{% endblock %}

@@ -1,0 +1,52 @@
+{% extends 'base.html' %}
+
+{% block title %}Favorites - My Store{% endblock %}
+
+{% block head %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/favouritepage.css') }}">
+{% endblock %}
+
+{% block content %}
+<div class="favorites-container">
+    <h1>Your Favorite Products</h1>
+    <div class="product-grid">
+        {% for product in favorites %}
+        <div class="product-card">
+            <img src="{{ product.image }}" alt="{{ product.name }}">
+
+            {% if product.is_best_seller %}
+                <div class="best-seller">Best Seller</div>
+            {% endif %}
+
+            <h2>{{ product.name }}</h2>
+
+            <p class="description">{{ product.description }}</p>
+
+            <p class="quality">{{ product.quality }}</p>
+
+            <div class="price-section">
+                {% if product.discount > 0 %}
+                    <span class="original-price">${{ product.original_price }}</span>
+                    <span class="discounted-price">${{ product.discounted_price }}</span>
+                    <span class="discount">{{ product.discount }}% OFF</span>
+                {% else %}
+                    <span class="final-price">${{ product.original_price }}</span>
+                {% endif %}
+            </div>
+
+            <p class="quantity">Quantity: {{ product.quantity }}</p>
+
+            <div class="actions">
+                <a href="/add_to_cart/{{ product.id }}" class="btn add-to-cart-btn">Add to Cart</a>
+                <a href="{{ url_for('remove_favorite', product_id=product.id) }}" class="btn remove-btn">❤️ Remove from Favorites</a>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+
+    {% if favorites|length == 0 %}
+        <p class="empty-message">You have no favorite products yet!</p>
+    {% endif %}
+</div>
+
+{% endblock %}

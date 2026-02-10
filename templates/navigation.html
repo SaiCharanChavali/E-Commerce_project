@@ -1,0 +1,32 @@
+<nav class="navbar bg-dark border-bottom border-body sticky-top" data-bs-theme="dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+      <img src=".\static\images\LOGO.jpg" alt="Logo" width="30" height="24" class="d-inline-block align-text-top">
+      SC MUSICALS
+    </a>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="{{ url_for('favorites') }}">My Favorites ({{ favorite_ids|length }})</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('add_order') }}">My Orders</a>
+        </li>
+      </ul>
+
+      <div class="auth-links">
+          {% if 'user_id' in session %}
+              <a href="{{ url_for('logout') }}" class="btn">Logout</a>
+          {% else %}
+              <a href="{{ url_for('login') }}" class="btn">Login</a>
+              <a href="{{ url_for('register') }}" class="btn">Register</a>
+          {% endif %}
+      </div>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+  </div>
+</nav>

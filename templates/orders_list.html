@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+
+{% block title %}My Orders - E-Commerce{% endblock %}
+
+{% block styles %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/orders_list.css') }}">
+{% endblock %}
+
+
+{% block content %}
+    <h2 class="mt-4 mb-4 text-center">My Orders</h2>
+
+    {% if orders %}
+        <div class="row row-cols-1 row-cols-md-2 g-4">
+            {% for order in orders %}
+                <div class="col">
+                    <div class="card h-100 shadow-sm">
+                        {% if order.product_image %}
+    <img src="{{ url_for('static', filename='images/' ~ order.product_image) }}" class="card-img-top" alt="{{ order.product_name }}">
+{% endif %}
+
+                        <div class="card-body">
+                            <h5 class="card-title">{{ order.product_name }}</h5>
+                            <p class="card-text">
+                                <strong>Order ID:</strong> {{ order.id }}<br>
+                                <strong>Quantity:</strong> {{ order.quantity }}<br>
+                                <strong>Total Price:</strong> ₹{{ order.total_price }}<br>
+                                <strong>Status:</strong> {{ order.status }}<br>
+                                <strong>Payment Mode:</strong> {{ order.payment_mode or 'Pending' }}<br>
+                                <strong>Order Date:</strong> {{ order.order_date.strftime('%d %b %Y') }}<br>
+                                <strong>Delivery Date:</strong> {{ order.delivery_date.strftime('%d %b %Y') }}
+                            </p>
+                            <a href="{{ url_for('orders', order_id=order.id) }}" class="btn btn-outline-primary w-100 mt-2">
+                                <i class="fa-solid fa-eye"></i> View Details
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+    {% else %}
+        <p class="text-muted text-center">You have not placed any orders yet.</p>
+    {% endif %}
+{% endblock %}

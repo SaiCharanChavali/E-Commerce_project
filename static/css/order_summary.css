@@ -1,0 +1,111 @@
+/* Order Container */
+.order-container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #f4f7fa;
+    border: 2px solid #0d47a1; /* Deep Blue border */
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(13, 71, 161, 0.1);
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Header */
+.order-container h2 {
+    color: #0d47a1;
+    margin-bottom: 25px;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* Details Box */
+.order-details {
+    background: #e3f2fd; /* Light Blue */
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #bbdefb;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+/* Detail Text */
+.order-details p {
+    font-size: 16px;
+    margin: 10px 0;
+    color: #333;
+}
+
+.order-details strong {
+    color: #0d47a1;
+}
+
+/* Status Styles */
+.status {
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 14px;
+    background-color: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeeba;
+}
+
+/* Status Color Variants */
+.processing {
+    background-color: #fff8e1;
+    color: #ff9800;
+    border-color: #ffe0b2;
+}
+
+.shipped {
+    background-color: #e3f2fd;
+    color: #2196f3;
+    border-color: #90caf9;
+}
+
+.out-for-delivery {
+    background-color: #e8f5e9;
+    color: #4caf50;
+    border-color: #a5d6a7;
+}
+
+.delivered {
+    background-color: #dcedc8;
+    color: #388e3c;
+    border-color: #c5e1a5;
+}
+
+.returned {
+    background-color: #ffebee;
+    color: #f44336;
+    border-color: #ef9a9a;
+}
+
+.cancelled {
+    background-color: #f5f5f5;
+    color: #757575;
+    border-color: #e0e0e0;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    background: #ffeb3b;
+    color: #0d47a1;
+    padding: 10px 20px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 25px;
+    border: 2px solid transparent;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #fdd835;
+    border-color: #0d47a1;
+    color: #0d47a1;
+    transform: scale(1.05);
+}
